@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>S–100 · Kinematics bench</title><link rel="icon" href="data:,"><link rel="stylesheet" href="style.css">
+<header><div><strong>∠</strong> Axis Works</div><span>ENGINEERING &nbsp; / &nbsp; SERIES 01</span></header>
+<main><div class="intro"><h1>Folding stand</h1><small>S–100 &nbsp;/&nbsp; ASSEMBLY STUDY</small></div>
+<div class="workspace"><section><nav aria-label="Camera"><button id="orbit">Perspective</button><button id="front">Front</button><button id="side">Right</button><button id="top">Top</button></nav>
+<div id="board"><canvas id="model" width="1280" height="960" tabindex="0" aria-label="3D stand. Use arrows to orbit."></canvas><canvas id="marks" width="1280" height="960"></canvas></div>
+<div class="strip"><label><input type="checkbox" id="points" checked> Axis centers</label><button id="reset">↺ &nbsp;Reset view</button></div></section>
+<aside><div class="key">01 &nbsp; / &nbsp; HINGE CONTROL</div><div class="degree"><input id="number" inputmode="decimal" aria-label="Angle in degrees" value="30"><span>°</span><button id="apply">Apply ↵</button></div>
+<input id="range" aria-label="Lift angle" type="range" step="0.1" min="0" max="60" value="30"><div id="presets"><button>0°</button><button>30°</button><button>60°</button></div>
+<div id="info" role="status">Drag to orbit · Arrow keys rotate</div>
+<div class="key">02 &nbsp; / &nbsp; DIMENSIONS</div>
+<div class="measure">Arm length <b>100.0 <em>mm</em></b></div>
+<div class="measure">Reach <b><output id="reach"></output> <em>mm</em></b></div>
+<div class="measure">Rise <b><output id="rise"></output> <em>mm</em></b></div>
+<div class="legend"><span>●</span> Pivot A &nbsp; &nbsp; <span>●</span> End B</div></aside></div>
+<footer>CONCEPT MODEL &nbsp; / &nbsp; IDEAL LEVELING &nbsp; · &nbsp; ALL DIMENSIONS IN MM</footer></main><script src="app.js"></script></html>

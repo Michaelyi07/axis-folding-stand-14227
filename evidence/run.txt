@@ -1,0 +1,44 @@
+Windows 10.0.19045 | Node v22.23.1 | Python 3.13.3 | pytest 8.3.4 | playwright 1.59.0 | pillow 12.3.0 | numpy 2.4.3
+Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36
+OUT = new run directory. BROWSER = Chromium headless shell executable.
+2026-12-28T17:29:38.171608+08:00
+python -B -m pytest tests/ -q -p no:cacheprovider
+...                                                                      [100%]
+3 passed in 0.04s
+
+
+exit=0 at 2026-12-28T17:29:42.722997+08:00
+2026-12-28T17:29:42.723068+08:00
+python -B qa/verify.py OUT BROWSER
+drag True Orbit · 121° / 8°
+reset True [30.0, 86.6, 50.0]
+key True Orbit · 28° / 24°
+frontCenters True {'A': [170.0, 346.0], 'B': [429.738, 196.0], 'max_error_px': 0.06962099999998372}
+pins True [[170.0, 346.0], [429.707, 196.0]]
+frontShape True {'iou': 0.9930943580045274, 'observed': [98, 148, 548, 418], 'expected': [98, 148, 548, 418]}
+sideCenters True {'A': [320.0, 346.0], 'B': [320.0, 196.0], 'max_error_px': 0.0}
+sideShape True {'iou': 1.0, 'observed': [203, 148, 437, 418], 'expected': [203, 148, 437, 418]}
+topCenters True {'A': [170.0, 240.0], 'B': [429.738, 240.0], 'max_error_px': 0.06962099999998372}
+topShape True {'iou': 1.0, 'observed': [98, 123, 548, 357], 'expected': [98, 123, 548, 357]}
+input0 True {'input': 0, 'angle': 0.0, 'rise': 0.0, 'reach': 100.0, 'pinRise': 0.0, 'pinReach': 100.0, 'status': 'Angle set to 0°'}
+input1 True {'input': 30, 'angle': 30.0, 'rise': 50.0, 'reach': 86.6, 'pinRise': 50.0, 'pinReach': 86.56896551724138, 'status': 'Angle set to 
+wrong_target True {'wrong': 52, 'pinRise': 50.0, 'decision': 'FAIL'}
+input2 True {'input': 60, 'angle': 60.0, 'rise': 86.6, 'reach': 50.0, 'pinRise': 86.56896551724138, 'pinReach': 50.0, 'status': 'Angle set to 
+input3 True {'input': 93, 'angle': 60.0, 'rise': 86.6, 'reach': 50.0, 'pinRise': 86.56896551724138, 'pinReach': 50.0, 'status': 'Limit applied
+input4 True {'input': -8, 'angle': 0.0, 'rise': 0.0, 'reach': 100.0, 'pinRise': 0.0, 'pinReach': 100.0, 'status': 'Limit applied · 0°'}
+input5 True {'input': 37.4, 'angle': 37.4, 'rise': 60.74, 'reach': 79.44, 'pinRise': 60.75142857142857, 'pinReach': 79.45428571428572, 'status
+input6 True {'input': '', 'angle': 37.4, 'rise': 60.74, 'reach': 79.44, 'pinRise': 60.75142857142857, 'pinReach': 79.45428571428572, 'status':
+input7 True {'input': 'abc', 'angle': 37.4, 'rise': 60.74, 'reach': 79.44, 'pinRise': 60.75142857142857, 'pinReach': 79.45428571428572, 'statu
+input8 True {'input': '1e309', 'angle': 37.4, 'rise': 60.74, 'reach': 79.44, 'pinRise': 60.75142857142857, 'pinReach': 79.45428571428572, 'sta
+preset0 True [0.0, 100.0, 0.0]
+preset1 True [30.0, 86.6, 50.0]
+preset2 True [60.0, 50.0, 86.6]
+range True [[0.0, 100.0, 0.0], [0.1, 100.0, 0.17], [60.0, 50.0, 86.6]]
+preserve True [60.0, 50.0, 86.6]
+apply True [30.0, 86.6, 50.0]
+near True [[320.0, 346.0], [320.0, 325.074]]
+mobile True 390
+runtime True []
+
+
+exit=0 at 2026-12-28T17:30:12.558591+08:00

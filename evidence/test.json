@@ -1,0 +1,342 @@
+{
+  "at": "2026-12-28T17:16:45.557416+08:00",
+  "node": "v22.23.1",
+  "clean": {
+    "app.js": "bf9bae4b2624e20cb975ec605e5a4a59f24a1e4f764cf118727ae0c88a7b47ae",
+    "index.html": "df92f7059b7664635e9a6272238f28987b6ca3033e2fb76a0452ca902936b88d",
+    "README.md": "ade9df69fd604fc14864e84fb180389dc897cffb35232aed0337d0ff80cf5fed",
+    "serve.mjs": "97a574eef5a848a76607d599e3ed72af28a082e182dc7e40be01d9a0e4c89e58",
+    "style.css": "34911c997143aa4cfb5c67dbf6e786981f3dce24e1cbdbb8bbf1f4f833ce5586"
+  },
+  "checks": {
+    "drag": {
+      "pass": true,
+      "measured": "Orbit · 121° / 8°"
+    },
+    "reset": {
+      "pass": true,
+      "measured": [
+        30.0,
+        86.6,
+        50.0
+      ]
+    },
+    "key": {
+      "pass": true,
+      "measured": "Orbit · 28° / 24°"
+    },
+    "frontCenters": {
+      "pass": true,
+      "measured": {
+        "A": [
+          170.0,
+          346.0
+        ],
+        "B": [
+          429.738,
+          196.0
+        ],
+        "max_error_px": 0.06962099999998372
+      }
+    },
+    "pins": {
+      "pass": true,
+      "measured": [
+        [
+          170.0,
+          346.0
+        ],
+        [
+          429.707,
+          196.0
+        ]
+      ]
+    },
+    "frontShape": {
+      "pass": true,
+      "measured": {
+        "iou": 0.9930943580045274,
+        "observed": [
+          98,
+          148,
+          548,
+          418
+        ],
+        "expected": [
+          98,
+          148,
+          548,
+          418
+        ]
+      }
+    },
+    "sideCenters": {
+      "pass": true,
+      "measured": {
+        "A": [
+          320.0,
+          346.0
+        ],
+        "B": [
+          320.0,
+          196.0
+        ],
+        "max_error_px": 0.0
+      }
+    },
+    "sideShape": {
+      "pass": true,
+      "measured": {
+        "iou": 1.0,
+        "observed": [
+          203,
+          148,
+          437,
+          418
+        ],
+        "expected": [
+          203,
+          148,
+          437,
+          418
+        ]
+      }
+    },
+    "topCenters": {
+      "pass": true,
+      "measured": {
+        "A": [
+          170.0,
+          240.0
+        ],
+        "B": [
+          429.738,
+          240.0
+        ],
+        "max_error_px": 0.06962099999998372
+      }
+    },
+    "topShape": {
+      "pass": true,
+      "measured": {
+        "iou": 1.0,
+        "observed": [
+          98,
+          123,
+          548,
+          357
+        ],
+        "expected": [
+          98,
+          123,
+          548,
+          357
+        ]
+      }
+    },
+    "input0": {
+      "pass": true,
+      "measured": {
+        "input": 0,
+        "angle": 0.0,
+        "rise": 0.0,
+        "reach": 100.0,
+        "pinRise": 0.0,
+        "pinReach": 100.0,
+        "status": "Angle set to 0°"
+      }
+    },
+    "input1": {
+      "pass": true,
+      "measured": {
+        "input": 30,
+        "angle": 30.0,
+        "rise": 50.0,
+        "reach": 86.6,
+        "pinRise": 50.0,
+        "pinReach": 86.56896551724138,
+        "status": "Angle set to 30°"
+      }
+    },
+    "wrong_target": {
+      "pass": true,
+      "measured": {
+        "wrong": 52,
+        "pinRise": 50.0,
+        "decision": "FAIL"
+      }
+    },
+    "input2": {
+      "pass": true,
+      "measured": {
+        "input": 60,
+        "angle": 60.0,
+        "rise": 86.6,
+        "reach": 50.0,
+        "pinRise": 86.56896551724138,
+        "pinReach": 50.0,
+        "status": "Angle set to 60°"
+      }
+    },
+    "input3": {
+      "pass": true,
+      "measured": {
+        "input": 93,
+        "angle": 60.0,
+        "rise": 86.6,
+        "reach": 50.0,
+        "pinRise": 86.56896551724138,
+        "pinReach": 50.0,
+        "status": "Limit applied · 60°"
+      }
+    },
+    "input4": {
+      "pass": true,
+      "measured": {
+        "input": -8,
+        "angle": 0.0,
+        "rise": 0.0,
+        "reach": 100.0,
+        "pinRise": 0.0,
+        "pinReach": 100.0,
+        "status": "Limit applied · 0°"
+      }
+    },
+    "input5": {
+      "pass": true,
+      "measured": {
+        "input": 37.4,
+        "angle": 37.4,
+        "rise": 60.74,
+        "reach": 79.44,
+        "pinRise": 60.75142857142857,
+        "pinReach": 79.45428571428572,
+        "status": "Angle set to 37.4°"
+      }
+    },
+    "input6": {
+      "pass": true,
+      "measured": {
+        "input": "",
+        "angle": 37.4,
+        "rise": 60.74,
+        "reach": 79.44,
+        "pinRise": 60.75142857142857,
+        "pinReach": 79.45428571428572,
+        "status": "Enter a number · Last angle restored"
+      }
+    },
+    "input7": {
+      "pass": true,
+      "measured": {
+        "input": "abc",
+        "angle": 37.4,
+        "rise": 60.74,
+        "reach": 79.44,
+        "pinRise": 60.75142857142857,
+        "pinReach": 79.45428571428572,
+        "status": "Enter a number · Last angle restored"
+      }
+    },
+    "input8": {
+      "pass": true,
+      "measured": {
+        "input": "1e309",
+        "angle": 37.4,
+        "rise": 60.74,
+        "reach": 79.44,
+        "pinRise": 60.75142857142857,
+        "pinReach": 79.45428571428572,
+        "status": "Enter a number · Last angle restored"
+      }
+    },
+    "preset0": {
+      "pass": true,
+      "measured": [
+        0.0,
+        100.0,
+        0.0
+      ]
+    },
+    "preset1": {
+      "pass": true,
+      "measured": [
+        30.0,
+        86.6,
+        50.0
+      ]
+    },
+    "preset2": {
+      "pass": true,
+      "measured": [
+        60.0,
+        50.0,
+        86.6
+      ]
+    },
+    "range": {
+      "pass": true,
+      "measured": [
+        [
+          0.0,
+          100.0,
+          0.0
+        ],
+        [
+          0.1,
+          100.0,
+          0.17
+        ],
+        [
+          60.0,
+          50.0,
+          86.6
+        ]
+      ]
+    },
+    "preserve": {
+      "pass": true,
+      "measured": [
+        60.0,
+        50.0,
+        86.6
+      ]
+    },
+    "apply": {
+      "pass": true,
+      "measured": [
+        30.0,
+        86.6,
+        50.0
+      ]
+    },
+    "near": {
+      "pass": true,
+      "measured": [
+        [
+          320.0,
+          346.0
+        ],
+        [
+          320.0,
+          325.074
+        ]
+      ]
+    },
+    "mobile": {
+      "pass": true,
+      "measured": 390
+    },
+    "runtime": {
+      "pass": true,
+      "measured": []
+    }
+  },
+  "errors": [],
+  "requests": [
+    "/",
+    "/style.css",
+    "/app.js"
+  ],
+  "ua": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/161.0.8219.4 Safari/537.36"
+}
